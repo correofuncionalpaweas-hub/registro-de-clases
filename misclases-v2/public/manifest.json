@@ -1,0 +1,8 @@
+{
+  "short_name": "MisClases",
+  "name": "MisClases",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#13151a",
+  "background_color": "#0a0c10"
+}
